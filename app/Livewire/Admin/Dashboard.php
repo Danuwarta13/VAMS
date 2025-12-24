@@ -56,7 +56,7 @@ class Dashboard extends Component
             'user_id'     => $request->user_id,
             'video_id'    => $request->video_id,
             'start_time'  => now(),
-            'end_time'    => now()->addSeconds($hours),
+            'end_time'    => now()->addHours($hours),
             'approved_by' => Auth::id(),
         ]);
 
